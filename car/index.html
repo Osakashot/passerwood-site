@@ -202,7 +202,7 @@ function b64ToArrayBuffer(b64){
   for(var i=0;i<len;i++) bytes[i] = bin.charCodeAt(i);
   return bytes.buffer;
 }
-var SAMPLE_PART_COUNT = 6; // sample.b64.part0 … part5（单文件超推送体积上限，故分片）
+var SAMPLE_PART_COUNT = 8; // sample.b64.part0 … part7（单文件超推送体积上限，故分片）
 async function fetchBundledSample(){
   log('开始加载内置样片: sample.b64（' + SAMPLE_PART_COUNT + ' 个分片）');
   var text = '';
